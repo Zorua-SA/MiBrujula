@@ -2,9 +2,9 @@
   "expo": {
     "name": "MiBrujula",
     "slug": "MiBrujula",
+     "icon": "./assets/images/icon.png",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
     "scheme": "mibrujula",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,

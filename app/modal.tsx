@@ -1,29 +1,47 @@
-import { Link } from 'expo-router';
-import { StyleSheet } from 'react-native';
-
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
+import React from 'react';
+import { StyleSheet, Text, View, Image, StatusBar } from 'react-native';
 
 export default function ModalScreen() {
   return (
-    <ThemedView style={styles.container}>
-      <ThemedText type="title">This is a modal</ThemedText>
-      <Link href="/" dismissTo style={styles.link}>
-        <ThemedText type="link">Go to home screen</ThemedText>
-      </Link>
-    </ThemedView>
+    <View style={styles.container}>
+      <StatusBar hidden />
+      <View style={styles.logoContainer}>
+        <Image
+          source={require('../assets/images/emblema.png')}
+          style={styles.logo}
+        />
+        <Text style={styles.title}>MiBrújula</Text>
+        <Text style={styles.subtitle}>Encuentra tu rumbo…</Text>
+      </View>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    alignItems: 'center',
+    backgroundColor: '#0a0a0a',
     justifyContent: 'center',
-    padding: 20,
+    alignItems: 'center',
   },
-  link: {
-    marginTop: 15,
-    paddingVertical: 15,
+  logoContainer: {
+    alignItems: 'center',
+  },
+  logo: {
+    width: 160,
+    height: 160,
+    resizeMode: 'contain',
+    tintColor: '#e0e0e0',
+  },
+  title: {
+    fontSize: 26,
+    color: '#e8e6ff',
+    fontWeight: 'bold',
+    marginTop: 20,
+  },
+  subtitle: {
+    fontSize: 16,
+    color: '#aaa',
+    marginTop: 8,
   },
 });
